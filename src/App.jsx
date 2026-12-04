@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import confetti from 'canvas-confetti';
-import { Ghost, Heart, Share2, RotateCcw, Info } from 'lucide-react';
+import { Coffee, Ghost, Heart, Share2, RotateCcw, Info } from 'lucide-react';
 import { Toaster, toast } from 'sonner';
 import { useGameState } from './lib/useGameState';
 import { GameBoard } from './components/GameBoard';
@@ -172,6 +172,14 @@ function App() {
         <p>Start at top-left. End at bottom-right.</p>
         <p>Traps are invisible. Hitting one reveals it and costs a life.</p>
         <p>Find the safe path to the exit.</p>
+        <a
+          href="https://buymeacoffee.com/nearbycoder"
+          target="_blank"
+          rel="noreferrer"
+          className="mt-4 inline-flex items-center gap-1 hover:text-gray-300 transition-colors"
+        >
+          <Coffee className="w-3 h-3" /> Buy me a coffee
+        </a>
       </div>
     </div>
   );
