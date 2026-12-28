@@ -1,7 +1,9 @@
-const CACHE_NAME = 'ghostpath-v1';
+const CACHE_NAME = 'ghostpath-v2';
 const ASSETS_TO_CACHE = ['/', '/index.html', '/ghost.svg', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
+  // Take over at once, so returning players don't keep the old cached page.
+  self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
       return cache.addAll(ASSETS_TO_CACHE);
